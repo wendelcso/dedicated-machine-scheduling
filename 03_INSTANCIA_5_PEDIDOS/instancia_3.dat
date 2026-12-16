@@ -1,0 +1,30 @@
+# Instancia 3 - Maior: atrasos e intervalos ociosos
+# Dados originais criados para o trabalho; nao pertencem ao artigo.
+# Unidade de tempo: horas. Modelo: Hoffmann, Neufeld e Buscher (2024).
+
+data;
+
+param n := 5;
+param m := 2;
+
+# Tempos de processamento p[i,j]
+param p :     1      2 :=
+         1     4      6
+         2     2      4
+         3     5      4
+         4     5      4
+         5     6      2 ;
+
+# Prazo de cada pedido
+param d :=
+    1   15
+    2   9
+    3   15
+    4   19
+    5   14 ;
+
+# Big-M calculado pelo Lema 5:
+# M = (6 + 4 + 5 + 5 + 6) + 19 = 45
+param M := 45;
+
+end;

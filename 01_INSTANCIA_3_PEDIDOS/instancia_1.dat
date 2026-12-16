@@ -1,0 +1,26 @@
+# Instancia 1 - Pequena: todos os pedidos no prazo
+# Dados originais criados para o trabalho; nao pertencem ao artigo.
+# Unidade de tempo: horas. Modelo: Hoffmann, Neufeld e Buscher (2024).
+
+data;
+
+param n := 3;
+param m := 2;
+
+# Tempos de processamento p[i,j]
+param p :     1      2 :=
+         1     2      4
+         2     3      2
+         3     4      3 ;
+
+# Prazo de cada pedido
+param d :=
+    1   6
+    2   8
+    3   11 ;
+
+# Big-M calculado pelo Lema 5:
+# M = (4 + 3 + 4) + 11 = 22
+param M := 22;
+
+end;

@@ -1,0 +1,28 @@
+# Instancia 2 - Intermediária: atraso e sequências distintas
+# Dados originais criados para o trabalho; nao pertencem ao artigo.
+# Unidade de tempo: horas. Modelo: Hoffmann, Neufeld e Buscher (2024).
+
+data;
+
+param n := 4;
+param m := 2;
+
+# Tempos de processamento p[i,j]
+param p :     1      2 :=
+         1     2      5
+         2     3      3
+         3     2      3
+         4     5      4 ;
+
+# Prazo de cada pedido
+param d :=
+    1   15
+    2   11
+    3   7
+    4   9 ;
+
+# Big-M calculado pelo Lema 5:
+# M = (5 + 3 + 3 + 5) + 15 = 31
+param M := 31;
+
+end;

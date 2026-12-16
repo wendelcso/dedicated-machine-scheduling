@@ -1,0 +1,11 @@
+# Sistema operacional
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Saídas e arquivos temporários GLPK / GUSEK
+*.sol
+*.lp
+*.mps
+*.log
+*.out
